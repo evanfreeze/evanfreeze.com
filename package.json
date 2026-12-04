@@ -11,14 +11,14 @@
   "license": "ISC",
   "private": true,
   "dependencies": {
-    "@astrojs/netlify": "^8.2.12",
-    "@astrojs/rss": "^4.0.19",
-    "astro": "^7.4.7"
+    "@astrojs/netlify": "^8.2.14",
+    "@astrojs/rss": "^4.0.20",
+    "astro": "^7.4.14"
   },
   "devDependencies": {
-    "eslint": "^10.14.0",
-    "eslint-config-prettier": "^10.1.8",
-    "prettier": "^3.9.10",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "prettier": "^3.10.2",
     "prettier-plugin-astro": "^0.14.1",
     "typescript": "^5.9.3"
   },
